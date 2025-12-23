@@ -10,7 +10,7 @@ from video_diffusion.prompt_attention.flow_traj_attn import (
     normalize_traj_and_mask,
     reshape_heads_to_batch_dim3
 )
-from video_diffusion.prompt_attention.semantic_flow_attention_high_efficiency import semantic_flow_fullframe_sreg
+# from video_diffusion.prompt_attention.semantic_flow_attention_high_efficiency import semantic_flow_fullframe_sreg
 from einops import rearrange
 import torch
 import torch.nn.functional as F
